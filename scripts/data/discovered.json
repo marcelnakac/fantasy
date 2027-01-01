@@ -1,0 +1,245 @@
+[
+ {
+  "federation": "BFZ",
+  "level": 4,
+  "competitionName": "Majstrovstvá regiónu - IV. liga BFZ",
+  "partName": "Majstrovstvá regiónu - IV. liga BFZ",
+  "competitionId": "6a1201b044ff24612e96f228",
+  "partId": "6a180319c9a61a70ee926907",
+  "rounds": 30
+ },
+ {
+  "federation": "BFZ",
+  "level": 5,
+  "competitionName": "V. liga BFZ",
+  "partName": "V. liga BFZ",
+  "competitionId": "6a1201f944ff24612e97a052",
+  "partId": "6a180371c9a61a70ee92690b",
+  "rounds": 30
+ },
+ {
+  "federation": "SsFZ",
+  "level": 4,
+  "competitionName": "Majstrovstvá regiónu - IV. liga SsFZ",
+  "partName": "IV. liga",
+  "competitionId": "6a154cf844ff24612e07e083",
+  "partId": "6a154cf83bff416b52e1da2d",
+  "rounds": 26
+ },
+ {
+  "federation": "SsFZ",
+  "level": 5,
+  "competitionName": "V. liga SsFZ",
+  "partName": "V. liga sk. Juh",
+  "competitionId": "6a193c2644ff24612e37f321",
+  "partId": "6a193c5fb5f9fd8631502df6",
+  "rounds": 26
+ },
+ {
+  "federation": "SsFZ",
+  "level": 5,
+  "competitionName": "V. liga SsFZ",
+  "partName": "V. liga sk. Sever",
+  "competitionId": "6a193c2644ff24612e37f321",
+  "partId": "6a193c3fb5f9fd8631502df5",
+  "rounds": 26
+ },
+ {
+  "federation": "SsFZ",
+  "level": 6,
+  "competitionName": "VI. liga SsFZ",
+  "partName": "VI. liga sk. A",
+  "competitionId": "6a193c9344ff24612e38c297",
+  "partId": "6a193cacb5f9fd8631502e00",
+  "rounds": 26
+ },
+ {
+  "federation": "SsFZ",
+  "level": 6,
+  "competitionName": "VI. liga SsFZ",
+  "partName": "VI. liga sk. B",
+  "competitionId": "6a193c9344ff24612e38c297",
+  "partId": "6a193cbfb5f9fd8631502e01",
+  "rounds": 26
+ },
+ {
+  "federation": "SsFZ",
+  "level": 6,
+  "competitionName": "VI. liga SsFZ",
+  "partName": "VI. liga sk. C",
+  "competitionId": "6a193c9344ff24612e38c297",
+  "partId": "6a193cd5b5f9fd8631502e02",
+  "rounds": 26
+ },
+ {
+  "federation": "SsFZ",
+  "level": 6,
+  "competitionName": "VI. liga SsFZ",
+  "partName": "VI. liga sk. D",
+  "competitionId": "6a193c9344ff24612e38c297",
+  "partId": "6a193cefb5f9fd8631502e03",
+  "rounds": 26
+ },
+ {
+  "federation": "VsFZ",
+  "level": 4,
+  "competitionName": "Majstrovstvo regiónu IV. liga Východ",
+  "partName": "Majstrovstvo regiónu IV. liga Východ",
+  "competitionId": "6a0f09fd5736165c0e627a32",
+  "partId": "6a14145d3bff416b52e1d80c",
+  "rounds": 26
+ },
+ {
+  "federation": "VsFZ",
+  "level": 5,
+  "competitionName": "V.liga Juh dospelí VsFZ",
+  "partName": "V.liga Juh dospelí VsFZ",
+  "competitionId": "6a0f0a525736165c0e6330fd",
+  "partId": "6a1414a33bff416b52e1d80e",
+  "rounds": 26
+ },
+ {
+  "federation": "VsFZ",
+  "level": 5,
+  "competitionName": "V.liga Sever dospelí VsFZ",
+  "partName": "V.liga Sever dospelí VsFZ",
+  "competitionId": "6a5df775705f8e9a4940e79b",
+  "partId": "6a5df775901ea953037c8d32",
+  "rounds": 26
+ },
+ {
+  "federation": "VsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Košicko-gemerská dospelí VsFZ",
+  "partName": "VI. liga Košicko-gemerská dospelí VsFZ",
+  "competitionId": "6a0f0a745736165c0e637097",
+  "partId": "6a1414c03bff416b52e1d80f",
+  "rounds": 26
+ },
+ {
+  "federation": "VsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Podtatranská dospelí VsFZ",
+  "partName": "VI. liga Podtatranská dospelí VsFZ",
+  "competitionId": "6a0f0b285736165c0e64e8f7",
+  "partId": "6a1415313bff416b52e1d812",
+  "rounds": 26
+ },
+ {
+  "federation": "VsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Šarišská dospelí VsFZ",
+  "partName": "VI. liga Šarišská dospelí VsFZ",
+  "competitionId": "6a0f0b5a5736165c0e655762",
+  "partId": "6a1415503bff416b52e1d813",
+  "rounds": 26
+ },
+ {
+  "federation": "VsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Vihorlatsko-dukelská dospelí VsFZ",
+  "partName": "VI. liga Vihorlatsko-dukelská dospelí VsFZ",
+  "competitionId": "6a0f0b0b5736165c0e64adc1",
+  "partId": "6a1415103bff416b52e1d811",
+  "rounds": 26
+ },
+ {
+  "federation": "VsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Zemplínska dospelí VsFZ",
+  "partName": "VI. liga Zemplínska dospelí VsFZ",
+  "competitionId": "6a0f0a8c5736165c0e63a24f",
+  "partId": "6a1414f43bff416b52e1d810",
+  "rounds": 26
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 4,
+  "competitionName": "Majstrovstvá regiónu - IV. liga Macron | yoursport ZsFZ",
+  "partName": "Majstrovstvá regiónu - IV. liga Macron | yoursport ZsFZ",
+  "competitionId": "6a0fdf345736165c0e132e9a",
+  "partId": "6a0fdf343bff416b52e1cfe7",
+  "rounds": 30
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 5,
+  "competitionName": "V. liga Juhovýchod Macron | yoursport ZsFZ",
+  "partName": "V. liga Juhovýchod Macron | yoursport  ZsFZ",
+  "competitionId": "6a0ff1ef5736165c0e3f366c",
+  "partId": "6a0ff1ef3bff416b52e1d011",
+  "rounds": 30
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 5,
+  "competitionName": "V. liga Severozápad Macron | yoursport ZsFZ",
+  "partName": "V. liga Severozápad  Macron | yoursport  ZsFZ",
+  "competitionId": "6a0ff21f5736165c0e3fa12b",
+  "partId": "6a0ff21f3bff416b52e1d012",
+  "rounds": 30
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Severovýchod Macron | yoursport  ZsFZ",
+  "partName": "Kvalifikačné stretnutie",
+  "competitionId": "6a0ff3155736165c0e41f151",
+  "partId": "6a757ae6db52af0a5278f546",
+  "rounds": 1
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Juh  Macron | yoursport  ZsFZ",
+  "partName": "VI. liga Juh  Macron | yoursport  ZsFZ",
+  "competitionId": "6a0ff2a75736165c0e40d814",
+  "partId": "6a0ff2a73bff416b52e1d015",
+  "rounds": 27
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 6,
+  "competitionName": "VI. liga  Sever  Macron | yoursport  ZsFZ",
+  "partName": "VI. liga Sever Macron | yoursport  ZsFZ",
+  "competitionId": "6a0ff3395736165c0e424726",
+  "partId": "6a0ff3393bff416b52e1d023",
+  "rounds": 26
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Severovýchod Macron | yoursport  ZsFZ",
+  "partName": "VI. liga Severovýchod Macron | yoursport  ZsFZ",
+  "competitionId": "6a0ff3155736165c0e41f151",
+  "partId": "6a0ff3153bff416b52e1d022",
+  "rounds": 30
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Stred  Macron | yoursport  ZsFZ",
+  "partName": "VI. liga Stred  Macron | yoursport  ZsFZ",
+  "competitionId": "6a0ff2525736165c0e4014cd",
+  "partId": "6a0ff2523bff416b52e1d013",
+  "rounds": 26
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Východ  Macron | yoursport  ZsFZ",
+  "partName": "VI. liga Východ  Macron | yoursport  ZsFZ",
+  "competitionId": "6a0ff2845736165c0e4082f9",
+  "partId": "6a0ff2843bff416b52e1d014",
+  "rounds": 30
+ },
+ {
+  "federation": "ZsFZ",
+  "level": 6,
+  "competitionName": "VI. liga Západ  Macron | yoursport  ZsFZ",
+  "partName": "VI. liga Západ  Macron | yoursport  ZsFZ",
+  "competitionId": "6a0ff2d65736165c0e4155e3",
+  "partId": "6a0ff2d63bff416b52e1d01e",
+  "rounds": 30
+ }
+]
